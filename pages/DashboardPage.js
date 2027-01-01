@@ -1,4 +1,4 @@
-export class DashboardPage {
+class DashboardPage {
   /**
    * @param {import('@playwright/test').Page} page
    */
@@ -166,5 +166,7 @@ export class DashboardPage {
     await this.openSidebarMenu('Fees', 'Transactions', 'Caution Deposit Refund');
   }
 }
+
+module.exports = { DashboardPage };
 
 

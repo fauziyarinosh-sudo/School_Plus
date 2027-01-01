@@ -29,3 +29,4 @@ test.describe('Tabulation - Grading Scale Settings', () => {
     expect(hasContent).toBe(true);
     console.log(`✓ Grading Scale Settings loaded at ${sharedPage.url()}`);
   });
+});

@@ -1,5 +1,5 @@
 const { expect } = require('@playwright/test');
-const { DashboardPage } = require('../../DashboardPage');
+const { DashboardPage } = require('../DashboardPage');
 
 class UsefulLinksPage {
   constructor(page) {
